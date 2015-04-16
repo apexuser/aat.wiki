@@ -10,4 +10,4 @@ First installation means that you had never tried to install this application be
 * choose `Parsing schema` - template schema, `Build Status` and `Application ID` - on your choice, and click `Install`
 * choose `Install Supporting Objects` - `Yes`
 * new application initialization: open SQL*Plus as template schema user and run script `app_init.sql` or execute procedure `init_new_app` of a package `auth_pkg`
-* run application and log in with new admin credentials.
+* run new application and log in with new admin credentials.
