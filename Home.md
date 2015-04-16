@@ -1,6 +1,7 @@
 ## Installation
 ### First installation
 First installation means that you had never tried to install this application before and hadn't created any of it database objects.
+
 1. open SQL*Plus as SYSDBA and execute script `aat_schema.sql` (it requires also files `auth_pkg.sql` and `auth_pkg_body.sql`), choose new schema name, password and tablespace. Script creates a new schema ("template schema" further) and a number of tables, triggers, constraints and a package `auth_pkg` in it
 2. log in into `INTERNAL` workspace in APEX as admin
 3. go to `Manage Workspaces` -> `Manage Workspace to Schema Assignments` and assign your template schema to desired workspace
