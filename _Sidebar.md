@@ -1,3 +1,3 @@
 Languages:
 * [English](https://github.com/apexuser/aat/wiki)
-* [Русский](https://github.com/apexuser/aat/wiki/Home-page-рашен-эдишен)
+* [Русский](https://github.com/apexuser/aat/wiki/Хоум-пэйдж-рашен-эдишен)
